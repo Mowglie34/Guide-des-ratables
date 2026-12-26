@@ -22,7 +22,7 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 - **Cartes et collections** : les 13 collections, où chercher et ce que ça débloque, avec un compteur que ta sauvegarde remplit, et des liens vers les cartes interactives
 - **Codes** : 69 codes de portes, garages et coffres, rangés par moment et par endroit, avec où lire le code et ce qu'il y a dedans. Une recherche pour quand tu es devant le clavier, et la Carte les affiche aussi
 - **Détails** : un bouton dans chaque case ouvre l'endroit précis, le bon moment, les étapes et ce que ça rapporte, sans quitter l'appli. Les liens des sites sont dedans, pour en lire plus
-- **Réussi ou raté** : deux boutons en haut de chaque case qui peut se rater. Le chapitre compte tes ratés à part
+- **Réussi ou raté** : deux boutons en haut de chaque case qui peut se rater. Le chapitre compte tes ratés à part, et sa barre se termine quand il ne reste rien à faire
 - **Avant de lancer une mission** : choisis la mission, l'appli te dit ce que tu perds si tu la lances maintenant et ce qu'il ne faut pas rater pendant
 - **Faire la tournée** : ce qui te reste dans un chapitre, ou tes épinglés, dans l'ordre qui demande le moins de route. La carte t'emmène d'un arrêt à l'autre et coche les cases
 - **Profil criminel et fins** : les 5 profils, comment rester Professionnel, la liste à cocher pour la meilleure fin et toutes les fins (cachées, gros spoilers)
