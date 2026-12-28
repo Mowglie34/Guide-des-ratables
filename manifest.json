@@ -2,10 +2,10 @@
  "schema": 1,
  "auteur": "Mowglie34",
  "app": {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "fichier": "GTO GUIDE.exe",
-  "sha256": "d6b8dfe19640371848af5e10b1c87b0498e29af2b56e81f8c020222e09ce46b9",
-  "taille": 12159488,
+  "sha256": "3312bd5c667cd5fca0dc59c698c4cfa1d154f918753949a04c42bc6c4161bec3",
+  "taille": 12175872,
   "notes": ""
  }
 }
