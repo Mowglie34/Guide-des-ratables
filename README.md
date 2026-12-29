@@ -16,6 +16,9 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 - **Missions** : les 91 missions de l'histoire à cocher, avec ce qui ouvre chacune, où aller, le nom écrit sur la carte du jeu, et les fiches de **Nocteris** (objectif, conseil, choix)
 - **Par catégorie** : armes uniques, véhicules et garages, argent, objets et collections, missions, sauvegardes
 - **Planques de gang** : les 40 planques avec leur voiture, leur arme unique, leurs montres et leurs codes de coffre
+- **Voitures** : les 178 voitures, camionnettes, motos et quads du jeu, avec la vraie marque et le vrai modèle qu'ils copient, leurs notes sur 10, le prix pour les enregistrer, la revente et leurs endroits sur la carte. Avec une recherche, le choix de la marque et un tri par vitesse ou par prix
+- **Ton garage** : tes voitures et l'endroit où elles sont, lus dans ta sauvegarde, les 21 garages à débloquer, et combien de voitures tu peux avoir au maximum, chapitre par chapitre
+- **Vêtements** : les 1 230 vêtements en vente, avec leurs couleurs, leur prix et les 82 boutiques reliées à la carte. 23 tenues conseillées, de 28 à 2 970 $, 29 pièces gratuites ou uniques avec l'endroit exact, et ce que Jason et Lucia ont déjà, lu dans ta sauvegarde
 - **Voitures en or** : les 15 véhicules de la collection « Bling-bling », où les trouver, ce qu'il faut pour les garder et le prix d'enregistrement
 - **Activités et sports** : basket, billard, golf, courses, drones, stands de tir, pêche, chasse… avec les trophées liés
 - **Missions spéciales et mystères** : les quêtes des inconnus et détraqués, étape par étape : ce qui est fait, la suite et où aller, lus dans ta sauvegarde. Ce qui peut encore se rater, l'OVNI, le singe-qui-pue, l'Enfer, le navire fantôme, le bunker du Président… et les rencontres au hasard qui donnent un objet unique (la voiture de Sal, la montre de Gene…)
@@ -27,10 +30,11 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 - **Avant de lancer une mission** : choisis la mission, l'appli te dit ce que tu perds si tu la lances maintenant et ce qu'il ne faut pas rater pendant
 - **Faire la tournée** : ce qui te reste dans un chapitre, ou tes épinglés, dans l'ordre qui demande le moins de route. La carte t'emmène d'un arrêt à l'autre et coche les cases
 - **Profil criminel et fins** : les 5 profils, comment rester Professionnel, la liste à cocher pour la meilleure fin et toutes les fins (cachées, gros spoilers)
-- **Stats et Concentration** : les bonus permanents de Santé, Endurance et Concentration rangés par chapitre, salle de sport et entraînement, avec tes vrais niveaux lus dans ta sauvegarde
+- **Stats et Concentration** : tes vrais niveaux lus dans ta sauvegarde, les bonus permanents de Santé, Endurance et Concentration rangés par chapitre, et un tuto sport court : où t'entraîner, quoi faire, comment monter et garder ses niveaux, quand la prochaine séance est possible, et les 10 défis de fitness
 - **Trophées** : les 55 trophées à cocher, avec ce qu'il te manque en chiffres (« 34 sur 100 ») et les plus proches d'abord
 - **Styles et livres** : les magazines qui débloquent coiffures, barbes, maquillages et tatouages, et toutes les lectures
 - **Objectifs et notes** : tes propres buts à cocher et un bloc-notes
+- **Téléphone** : le guide sur ton iPhone, ton Android ou ta tablette, par le Wi-Fi de la maison. Tu vises un carré avec l'appareil photo, rien à installer, et une case cochée d'un côté se coche de l'autre. Il marche aussi sans sauvegarde, pour jouer sur console avec le PC allumé
 - **Plusieurs parties** : une progression séparée par partie, et « Tout décocher » avec copie de sécurité
 - **Menu à ta façon** : glisse les onglets et les catégories où tu veux, cache ceux qui ne te servent pas, mets le menu à gauche ou à droite
 - **Modifications** : tout ce qui a changé dans l'appli, version par version, et chaque case corrigée avec l'avant et le maintenant
@@ -63,13 +67,14 @@ Le guide est réservé aux amis de Mowglie34. Au premier lancement, un **code PC
 ## 🔒 Confidentialité
 
 - Aucune donnée personnelle n'est collectée. Ta progression reste sur ton PC (`donnees\guide-progression.json`, dans le dossier de l'appli).
-- Ta sauvegarde du jeu est lue sur ton PC, et les copies du filet de sécurité restent dans le dossier de l'appli. Rien n'en sort. L'appli n'écrit dans ta sauvegarde que si tu cliques sur « Remettre ».
+- Ta sauvegarde du jeu est lue sur ton PC, et les copies du filet de sécurité restent dans le dossier de l'appli. L'appli n'écrit dans ta sauvegarde que si tu cliques sur « Remettre ».
 - Le code PC est une empreinte de l'identifiant de ton Windows : il ne contient rien de personnel. L'appli vérifie ton accès une fois, au démarrage, en lisant ce dépôt (sans Internet, elle tient 14 jours).
-- L'appli se connecte seulement à ce dépôt GitHub. Les liens vers les cartes et les guides s'ouvrent dans ton navigateur.
+- L'onglet « Téléphone » est éteint tant que tu ne l'allumes pas. Allumé, le guide et ta progression passent de ton PC à ton téléphone par ton Wi-Fi, sans passer par Internet, et seulement avec l'adresse qui contient ton code. Seuls les appareils de ton réseau, ou de ton compte Tailscale, peuvent l'ouvrir.
+- Rien d'autre ne sort de ton PC : l'appli se connecte seulement à ce dépôt GitHub. Les liens vers les cartes et les guides s'ouvrent dans ton navigateur.
 
 ## ℹ️ À savoir
 
-Guide de fans **non officiel**, sans lien avec l'éditeur du jeu. Les infos viennent de guides publics (KeenGamer, BeatCopGame, ConquestCapped, TheClick, AlcastHQ, VGC…), liés dans le guide. Les éléments marqués ⚠ sont à vérifier en jeu.
+Guide de fans **non officiel**, sans lien avec l'éditeur du jeu. Les infos viennent de guides publics (KeenGamer, BeatCopGame, ConquestCapped, TheClick, AlcastHQ, VGC…), liés dans le guide. Les notes et les prix des voitures viennent de MetaForge, les prix et les boutiques des vêtements du relevé de shyncf (les liens sont en bas du guide, dans l'appli). Les éléments marqués ⚠ sont à vérifier en jeu.
 
 La page « Leonida 100 » est l'œuvre de **Nocteris**. Sa carte, ses icônes et ses lieux viennent de la carte de **fbritoferreira** et contributeurs ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)), avec les modifications et les liens indiqués dans la page.
 
